@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+frontend/dist/
+frontend/.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+backend/__pycache__/
+backend/routes/__pycache__/
+*.db
+*.db-shm
+*.db-wal
+.venv/
+venv/
+
+# Editor
+.DS_Store
+.vscode/
+*.swp
+
+# Env
+.env
+.env.local
